@@ -1,0 +1,53 @@
+<div align="center">
+  <a href="https://vernt.app">
+    <img src="https://github.com/user-attachments/assets/c7a5f28f-8450-4229-99a0-88124ebddf4e" alt="VERNT — Trust through proof." width="100%">
+  </a>
+
+  <h2>Digital trust infrastructure for Telegram & TON.</h2>
+
+  <p>On-chain intelligence, market insights and risk analysis in one connected experience.</p>
+
+  <p>
+    <a href="https://vernt.app"><strong>Explore VERNT →</strong></a>
+    &nbsp;·&nbsp;
+    <a href="https://t.me/verntbot">Telegram Mini App</a>
+    &nbsp;·&nbsp;
+    <a href="https://t.me/verntapp">Community</a>
+  </p>
+</div>
+
+---
+
+## Trust, built on evidence.
+
+VERNT is a Web3 intelligence platform designed to make digital assets, blockchain activity and online interactions easier to understand.
+
+Built around the TON ecosystem and Telegram, VERNT brings together on-chain information and market intelligence to help people make more informed decisions.
+
+## The ecosystem
+
+| Product | Focus |
+| :--- | :--- |
+| **Blockchain Intelligence** | Explore TON blockchain activity, wallet context and transaction insights. |
+| **Gift Market Intelligence** | Discover Telegram collectibles, compare market information and follow price trends. |
+| **Deal Check** | Review relevant information and potential risk indicators before a deal. |
+| **Identity & Risk Analysis** | Understand available identity signals and assess digital interactions with more context. |
+
+## Our approach
+
+- **Evidence first.** Make information accessible, understandable and traceable wherever possible.
+- **Security by design.** Treat privacy, responsible access and risk awareness as engineering priorities.
+- **Built for the ecosystem.** Develop practical tools for Telegram, TON and the wider Web3 community.
+
+## Building the developer ecosystem
+
+We are working toward a more connected ecosystem of developer tools, documented integrations and selected open-source components. Public releases will be available through this organization as they become ready.
+
+VERNT's core application and internal infrastructure remain privately maintained.
+
+---
+
+<div align="center">
+  <p><strong>VERNT</strong> · Trust through proof.</p>
+  <p><a href="https://vernt.app">vernt.app</a> &nbsp;·&nbsp; <a href="https://t.me/verntapp">Telegram</a> &nbsp;·&nbsp; <a href="mailto:hello@vernt.app">hello@vernt.app</a></p>
+</div>
