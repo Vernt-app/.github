@@ -1,4 +1,6 @@
 <div align="center">
+  <p><strong>English</strong> &nbsp;·&nbsp; <a href="https://github.com/Vernt-app/.github/blob/main/profile/README.de.md">Deutsch</a> &nbsp;·&nbsp; <a href="https://github.com/Vernt-app/.github/blob/main/profile/README.uk.md">Українська</a> &nbsp;·&nbsp; <a href="https://github.com/Vernt-app/.github/blob/main/profile/README.ru.md">Русский</a></p>
+
   <a href="https://vernt.app">
     <img src="https://github.com/user-attachments/assets/c7a5f28f-8450-4229-99a0-88124ebddf4e" alt="VERNT — Trust through proof." width="100%">
   </a>
