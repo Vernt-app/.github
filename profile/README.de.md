@@ -46,7 +46,9 @@ Ausgerichtet auf das TON-Ökosystem und Telegram, verbindet VERNT On-Chain-Daten
 
 ## Ein Ökosystem für Entwickler
 
-Wir arbeiten an einem stärker vernetzten Ökosystem aus Entwicklerwerkzeugen, dokumentierten Integrationen und ausgewählten Open-Source-Komponenten. Öffentliche Versionen werden über diese Organisation bereitgestellt, sobald sie fertig sind.
+Unsere Open-Source-Ressourcen für Entwickler stehen jetzt unter der MIT-Lizenz bereit. Das SDK ist eine frühe Vorschau; die Beispiele funktionieren offline mit synthetischen Daten.
+
+[**VERNT SDK**](https://github.com/Vernt-app/vernt-sdk) · [**Documentation**](https://github.com/Vernt-app/vernt-docs) · [**Examples**](https://github.com/Vernt-app/vernt-examples)
 
 Die Kernanwendung von VERNT und die interne Infrastruktur werden weiterhin privat gepflegt.
 
