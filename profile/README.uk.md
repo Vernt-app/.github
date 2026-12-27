@@ -52,6 +52,11 @@ VERNT — це аналітична платформа Web3, створена, �
 
 Основний застосунок VERNT і внутрішня інфраструктура залишаються закритими.
 
+**Почніть розробку:** [Швидкий старт](https://github.com/Vernt-app/vernt-docs/blob/main/guides/developer-quickstart.md) · [Публічна дорожня карта](https://github.com/Vernt-app/vernt-docs/blob/main/ROADMAP.md) · [Інтерфейс для розробників](https://vernt.app/developers) · [Обговорення спільноти](https://github.com/Vernt-app/.github/discussions).
+
+Якщо відкриті репозиторії корисні для вас, будемо раді зіркам, пропозиціям і внескам.
+
+
 ---
 
 <div align="center">
