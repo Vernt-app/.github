@@ -34,6 +34,9 @@ VERNT — аналитическая Web3-платформа, созданная
 | **Gift Market Intelligence** | Поиск коллекционных подарков Telegram, сравнение рыночных данных и отслеживание ценовых тенденций. |
 | **Deal Check** | Проверка актуальной информации и возможных признаков риска перед сделкой. |
 | **Identity & Risk Analysis** | Анализ доступных сигналов идентичности и цифровых взаимодействий с учётом контекста. |
+| **VERNY — Discord** | Многоязычный бот сообщества, рыночные сводки и новости о подарках Telegram. |
+
+**Публичные ресурсы:** [VERNT](https://vernt.app/) · [Коллекция Creamy Bowl](https://vernt.app/explore/creamybowl) · [Новости Telegram](https://t.me/verntapp) · [Обсуждения сообщества](https://github.com/Vernt-app/.github/discussions).
 
 ## Наш подход
 
