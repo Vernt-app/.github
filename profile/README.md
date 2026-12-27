@@ -52,6 +52,11 @@ Our open-source developer resources are now available under the MIT license. The
 
 VERNT's core application and internal infrastructure remain privately maintained.
 
+**Start building:** [Developer quick start](https://github.com/Vernt-app/vernt-docs/blob/main/guides/developer-quickstart.md) · [Public roadmap](https://github.com/Vernt-app/vernt-docs/blob/main/ROADMAP.md) · [Developer interface](https://vernt.app/developers) · [Community discussions](https://github.com/Vernt-app/.github/discussions).
+
+Star the public repositories if they help you; we welcome issues, examples and contributions.
+
+
 ---
 
 <div align="center">
