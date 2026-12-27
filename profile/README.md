@@ -34,6 +34,9 @@ Built around the TON ecosystem and Telegram, VERNT brings together on-chain info
 | **Gift Market Intelligence** | Discover Telegram collectibles, compare market information and follow price trends. |
 | **Deal Check** | Review relevant information and potential risk indicators before a deal. |
 | **Identity & Risk Analysis** | Understand available identity signals and assess digital interactions with more context. |
+| **VERNY — Discord** | Multilingual community bot, market updates and Telegram Gifts news. |
+
+**Explore public resources:** [VERNT](https://vernt.app/) · [Creamy Bowl collection](https://vernt.app/explore/creamybowl) · [Telegram news](https://t.me/verntapp) · [Community discussions](https://github.com/Vernt-app/.github/discussions).
 
 ## Our approach
 
