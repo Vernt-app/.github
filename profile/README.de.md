@@ -52,6 +52,11 @@ Unsere Open-Source-Ressourcen für Entwickler stehen jetzt unter der MIT-Lizenz 
 
 Die Kernanwendung von VERNT und die interne Infrastruktur werden weiterhin privat gepflegt.
 
+**Jetzt einsteigen:** [Schnellstart](https://github.com/Vernt-app/vernt-docs/blob/main/guides/developer-quickstart.md) · [Öffentliche Roadmap](https://github.com/Vernt-app/vernt-docs/blob/main/ROADMAP.md) · [Entwicklerschnittstelle](https://vernt.app/developers) · [Community-Diskussionen](https://github.com/Vernt-app/.github/discussions).
+
+Wenn die öffentlichen Repositories hilfreich sind, freuen wir uns über Sterne, Issues und Beiträge.
+
+
 ---
 
 <div align="center">
